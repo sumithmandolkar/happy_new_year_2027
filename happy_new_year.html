@@ -1,0 +1,973 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy New Year 2027 | Digital Wish Tree</title>
+
+<style>
+
+/* =================================
+   1. GLOBAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #fffdf5,
+        #f8f1df,
+        #ffffff
+    );
+
+    color: #51452f;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+
+    max-width: 850px;
+    width: 92%;
+
+    margin: auto;
+    padding: 45px 10px;
+}
+
+
+/* =================================
+   2. MAIN HEADING
+================================= */
+
+.subtitle {
+    color: #b18a24;
+
+    letter-spacing: 5px;
+    font-size: 14px;
+
+    margin-bottom: 20px;
+
+    text-shadow: 0 0 8px #f5df9b;
+}
+
+h1 {
+    font-size: clamp(35px, 8vw, 65px);
+
+    background: linear-gradient(
+        90deg,
+        #a77c13,
+        #e8c766,
+        #b18a24,
+        #f5e3a3
+    );
+
+    background-size: 200%;
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: goldShine 3s linear infinite;
+}
+
+@keyframes goldShine {
+
+    from {
+        background-position: 0%;
+    }
+
+    to {
+        background-position: 200%;
+    }
+
+}
+
+.year {
+
+    font-size: clamp(65px, 14vw, 110px);
+
+    color: #c9a227;
+
+    text-shadow:
+        0 2px 2px #ffffff,
+        0 0 12px #e8d28a,
+        0 0 30px #d4af37;
+
+    margin: 10px;
+}
+
+.description {
+
+    color: #665638;
+
+    line-height: 1.8;
+
+    margin: 20px auto;
+
+}
+
+
+/* =================================
+   3. BUTTON DESIGN
+================================= */
+
+button {
+
+    padding: 13px 25px;
+
+    border: 2px solid #c9a227;
+
+    border-radius: 30px;
+
+    background: linear-gradient(
+        135deg,
+        #d4af37,
+        #f5e3a3,
+        #c9a227
+    );
+
+    color: #ffffff;
+
+    font-weight: bold;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 15px #d4af3755;
+
+    transition: 0.3s;
+
+}
+
+button:hover {
+
+    background: #fff8df;
+
+    color: #a77c13;
+
+    box-shadow: 0 0 25px #d4af37;
+
+    transform: scale(1.06);
+
+}
+
+
+/* =================================
+   4. DIGITAL WISH TREE
+================================= */
+
+.tree-section {
+
+    margin-top: 65px;
+
+}
+
+.tree-section h2 {
+
+    color: #b18a24;
+
+    font-size: 30px;
+
+    text-shadow: 0 0 10px #f5df9b;
+
+    margin-bottom: 12px;
+
+}
+
+.tree-section p {
+
+    color: #665638;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* TREE SHAPE */
+
+.tree {
+
+    position: relative;
+
+    width: 310px;
+
+    height: 370px;
+
+    margin: 20px auto;
+
+}
+
+.tree-body {
+
+    position: absolute;
+
+    bottom: 15px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 0;
+
+    height: 0;
+
+    border-left: 125px solid transparent;
+
+    border-right: 125px solid transparent;
+
+    border-bottom: 300px solid #c9a227;
+
+    filter: drop-shadow(0 0 12px #d4af37);
+
+}
+
+
+/* TREE TRUNK */
+
+.tree-body::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: -5px;
+
+    top: 300px;
+
+    width: 10px;
+
+    height: 55px;
+
+    background: #a77c13;
+
+    box-shadow: 0 0 12px #d4af37;
+
+}
+
+
+/* =================================
+   5. INTERACTIVE GOLDEN STARS
+================================= */
+
+.wish-star {
+
+    position: absolute;
+
+    z-index: 3;
+
+    width: 42px;
+
+    height: 42px;
+
+    border: 1px solid #d4af37;
+
+    border-radius: 50%;
+
+    background: #fffdf5;
+
+    color: #c9a227;
+
+    font-size: 23px;
+
+    box-shadow: 0 0 12px #d4af37;
+
+    padding: 0;
+
+    animation: goldGlow 1.5s infinite alternate;
+
+}
+
+.wish-star:hover {
+
+    background: #d4af37;
+
+    color: white;
+
+    box-shadow: 0 0 25px #d4af37;
+
+}
+
+
+@keyframes goldGlow {
+
+    from {
+
+        box-shadow: 0 0 5px #d4af37;
+
+    }
+
+    to {
+
+        box-shadow: 0 0 20px #e8c766;
+
+    }
+
+}
+
+
+/* STAR POSITIONS */
+
+.star1 {
+    top: 0;
+    left: 134px;
+}
+
+.star2 {
+    top: 65px;
+    left: 75px;
+}
+
+.star3 {
+    top: 65px;
+    left: 195px;
+}
+
+.star4 {
+    top: 145px;
+    left: 35px;
+}
+
+.star5 {
+    top: 145px;
+    left: 235px;
+}
+
+.star6 {
+    top: 225px;
+    left: 85px;
+}
+
+.star7 {
+    top: 225px;
+    left: 185px;
+}
+
+
+/* =================================
+   6. WISH MESSAGE CARD
+================================= */
+
+.wish-message {
+
+    display: none;
+
+    max-width: 500px;
+
+    margin: 25px auto;
+
+    padding: 25px;
+
+    background: #ffffff;
+
+    border: 1px solid #d4af37;
+
+    border-radius: 18px;
+
+    box-shadow: 0 5px 25px #d4af3733;
+
+    animation: appear 0.5s ease;
+
+}
+
+.wish-message h3 {
+
+    color: #b18a24;
+
+    margin-bottom: 15px;
+
+}
+
+.wish-message p {
+
+    color: #51452f;
+
+    line-height: 1.8;
+
+}
+
+
+/* =================================
+   7. SURPRISE GREETING
+================================= */
+
+#surprise {
+
+    display: none;
+
+    margin: 35px auto;
+
+    padding: 25px;
+
+    max-width: 550px;
+
+    background: #ffffff;
+
+    border: 1px solid #d4af37;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 25px #d4af3744;
+
+    animation: appear 0.5s ease;
+
+}
+
+#surprise h2 {
+
+    color: #b18a24;
+
+    margin-bottom: 15px;
+
+}
+
+#surprise p {
+
+    color: #51452f;
+
+    line-height: 1.9;
+
+}
+
+
+/* =================================
+   8. APPEAR ANIMATION
+================================= */
+
+@keyframes appear {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* =================================
+   9. GOLDEN CONFETTI
+================================= */
+
+.confetti {
+
+    position: fixed;
+
+    top: -15px;
+
+    width: 8px;
+
+    height: 12px;
+
+    z-index: 10;
+
+    pointer-events: none;
+
+    animation: fall 3s linear forwards;
+
+}
+
+@keyframes fall {
+
+    to {
+
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+
+/* =================================
+   10. FOOTER
+================================= */
+
+footer {
+
+    margin-top: 45px;
+
+    color: #a18a55;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+}
+
+
+/* =================================
+   11. MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 35px 5px;
+    }
+
+    .tree {
+        transform: scale(0.9);
+        transform-origin: top center;
+        margin-bottom: -30px;
+    }
+
+    .tree-section h2 {
+        font-size: 25px;
+    }
+
+    .wish-message {
+        padding: 18px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =================================
+     MAIN WEBSITE CONTENT
+================================= -->
+
+<div class="container">
+
+
+    <!-- MAIN HEADING -->
+
+    <div class="subtitle">
+
+        ✨ A NEW BEGINNING ✨
+
+    </div>
+
+
+    <h1>
+
+        HAPPY NEW YEAR
+
+    </h1>
+
+
+    <div class="year">
+
+        2027
+
+    </div>
+
+
+    <p class="description">
+
+        A fresh start, a new journey and endless possibilities!
+
+        <br>
+
+        Let's welcome 2027 with love, happiness and success.
+
+    </p>
+
+
+
+    <!-- SURPRISE BUTTON -->
+
+    <button onclick="showSurprise()">
+
+        🎁 Click For Your Surprise
+
+    </button>
+
+
+
+    <!-- =================================
+         DIGITAL WISH TREE
+    ================================= -->
+
+    <section class="tree-section">
+
+
+        <h2>
+
+            🌟 Digital Wish Tree 🌟
+
+        </h2>
+
+
+        <p>
+
+            Every star holds a special wish.
+
+            <br>
+
+            Click a glowing star to discover your blessing!
+
+        </p>
+
+
+        <!-- TREE -->
+
+        <div class="tree">
+
+
+            <div class="tree-body"></div>
+
+
+            <!-- SEVEN INTERACTIVE STARS -->
+
+            <button
+                class="wish-star star1"
+                onclick="showWish(0)"
+                aria-label="Wish 1">
+                ⭐
+            </button>
+
+
+            <button
+                class="wish-star star2"
+                onclick="showWish(1)"
+                aria-label="Wish 2">
+                ✨
+            </button>
+
+
+            <button
+                class="wish-star star3"
+                onclick="showWish(2)"
+                aria-label="Wish 3">
+                ⭐
+            </button>
+
+
+            <button
+                class="wish-star star4"
+                onclick="showWish(3)"
+                aria-label="Wish 4">
+                💛
+            </button>
+
+
+            <button
+                class="wish-star star5"
+                onclick="showWish(4)"
+                aria-label="Wish 5">
+                ✨
+            </button>
+
+
+            <button
+                class="wish-star star6"
+                onclick="showWish(5)"
+                aria-label="Wish 6">
+                ⭐
+            </button>
+
+
+            <button
+                class="wish-star star7"
+                onclick="showWish(6)"
+                aria-label="Wish 7">
+                💖
+            </button>
+
+
+        </div>
+
+
+
+        <!-- WISH MESSAGE CARD -->
+
+        <div class="wish-message" id="wishMessage">
+
+
+            <h3 id="wishTitle">
+
+                A Special Wish For You
+
+            </h3>
+
+
+            <p id="wishText"></p>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =================================
+         SURPRISE GREETING
+    ================================= -->
+
+    <div id="surprise">
+
+
+        <h2>
+
+            🤍 A Special Wish For Everyone 🤍
+
+        </h2>
+
+
+        <p>
+
+            May 2027 bring unlimited happiness,
+            good health, success and beautiful memories.
+
+            <br><br>
+
+            May every dream you chase become reality.
+
+            <br><br>
+
+            Keep smiling, keep growing and
+            never stop believing in yourself.
+
+            <br><br>
+
+            May your life sparkle like gold
+            and shine with endless possibilities.
+
+            <br><br>
+
+            Wishing you 365 days of love,
+            happiness and success!
+
+            <br><br>
+
+            ✨ HAPPY NEW YEAR 2027! ✨
+
+            <br><br>
+
+            With love and best wishes! 🤍
+
+        </p>
+
+
+    </div>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        Made with ❤️ and a little bit of code.
+
+        <br>
+
+        Welcome 2027 ✨
+
+    </footer>
+
+
+</div>
+
+
+
+<!-- =================================
+     JAVASCRIPT
+================================= -->
+
+<script>
+
+
+/* =================================
+   1. DIGITAL WISH TREE DATA
+================================= */
+
+
+const wishes = [
+
+    "May your life shine with happiness and endless opportunities! ✨",
+
+    "May success follow you in everything you do this year! 🚀",
+
+    "May your dreams become reality and your hard work pay off! 🌟",
+
+    "May your heart always be filled with love, peace and kindness! 💛",
+
+    "May you discover new opportunities and achieve great things! 🎯",
+
+    "May every challenge make you stronger and wiser! 💪",
+
+    "May 2027 bring beautiful memories and wonderful surprises! 💖"
+
+];
+
+
+
+/* =================================
+   2. DISPLAY TREE WISH
+================================= */
+
+
+function showWish(index) {
+
+
+    const message =
+        document.getElementById("wishMessage");
+
+
+    const title =
+        document.getElementById("wishTitle");
+
+
+    const text =
+        document.getElementById("wishText");
+
+
+    title.textContent =
+        "🌟 Wish Number " + (index + 1);
+
+
+    text.textContent =
+        wishes[index];
+
+
+    message.style.display = "block";
+
+
+    createConfetti();
+
+
+    // Smoothly move to the displayed wish
+
+    message.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+    });
+
+}
+
+
+
+/* =================================
+   3. SURPRISE GREETING
+================================= */
+
+
+function showSurprise() {
+
+
+    const message =
+        document.getElementById("surprise");
+
+
+    message.style.display = "block";
+
+
+    createConfetti();
+
+
+    message.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+    });
+
+}
+
+
+
+/* =================================
+   4. GOLDEN CONFETTI EFFECT
+================================= */
+
+
+function createConfetti() {
+
+
+    const colors = [
+
+        "#D4AF37",
+        "#FFD700",
+        "#FFFDF5",
+        "#F5E3A3",
+        "#C9A227",
+        "#FFFFFF"
+
+    ];
+
+
+    for (let i = 0; i < 80; i++) {
+
+
+        const piece =
+            document.createElement("div");
+
+
+        piece.className = "confetti";
+
+
+        piece.style.left =
+            Math.random() * 100 + "vw";
+
+
+        piece.style.backgroundColor =
+            colors[
+                Math.floor(
+                    Math.random() * colors.length
+                )
+            ];
+
+
+        piece.style.animationDuration =
+            (2 + Math.random() * 3) + "s";
+
+
+        piece.style.animationDelay =
+            Math.random() * 1.5 + "s";
+
+
+        document.body.appendChild(piece);
+
+
+        setTimeout(() => {
+
+            piece.remove();
+
+        }, 5000);
+
+
+    }
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>
