@@ -56,4 +56,1157 @@ body {
 /* Top Utility Bar */
 .top-bar {
     display: flex;
-    justify-content: space-between
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+}
+
+.day-pill,
+.sound-btn {
+    padding: 7px 15px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    border: 1px solid rgba(255, 217, 102, 0.48);
+    background: rgba(20, 24, 66, 0.78);
+    color: #fce7a8;
+    backdrop-filter: blur(6px);
+}
+
+.sound-btn {
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.sound-btn:hover {
+    background: rgba(255, 217, 102, 0.2);
+    transform: translateY(-1px);
+}
+
+
+/* =================================
+   2. MAIN HEADING & HERO CARD
+================================= */
+
+.subtitle {
+    color: #f9e29c;
+    letter-spacing: 4.5px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-shadow: 0 0 12px rgba(255, 218, 121, 0.55);
+}
+
+h1 {
+    font-size: clamp(32px, 8vw, 60px);
+    background: linear-gradient(90deg, #ffd166, #fff2b2, #f7a8b8, #9bf6ff, #ffd166);
+    background-size: 220%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: festiveShine 4.5s linear infinite;
+}
+
+@keyframes festiveShine {
+    from { background-position: 0%; }
+    to { background-position: 220%; }
+}
+
+.year {
+    font-size: clamp(58px, 14vw, 102px);
+    font-weight: 800;
+    color: #ffd966;
+    text-shadow:
+        0 2px 10px rgba(0, 0, 0, 0.65),
+        0 0 18px rgba(255, 215, 0, 0.55),
+        0 0 38px rgba(244, 162, 97, 0.45);
+    margin: 2px 0 12px;
+    line-height: 1.05;
+}
+
+.personal-greeting {
+    display: none;
+    font-size: clamp(18px, 4vw, 24px);
+    color: #fff3c4;
+    font-weight: 700;
+    margin-bottom: 12px;
+    text-shadow: 0 0 14px rgba(255, 215, 0, 0.5);
+}
+
+.sender-badge {
+    display: inline-block;
+    padding: 8px 22px;
+    margin-bottom: 22px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 214, 112, 0.58);
+    background: rgba(255, 214, 112, 0.1);
+    color: #fce7a8;
+    font-size: 14px;
+    letter-spacing: 0.7px;
+}
+
+.hero-card-wrap {
+    margin: 8px auto 24px;
+    max-width: 400px;
+    border-radius: 22px;
+    background: rgba(255, 215, 102, 0.06);
+}
+
+.hero-card {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 22px;
+    border: 2px solid rgba(255, 214, 112, 0.8);
+    box-shadow:
+        0 16px 42px rgba(0, 0, 0, 0.58),
+        0 0 30px rgba(255, 196, 86, 0.32);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.hero-card:hover {
+    transform: translateY(-4px) scale(1.01);
+    box-shadow:
+        0 20px 48px rgba(0, 0, 0, 0.65),
+        0 0 40px rgba(255, 215, 0, 0.45);
+}
+
+.description {
+    color: #e2dbcd;
+    line-height: 1.8;
+    max-width: 580px;
+    margin: 14px auto 26px;
+    font-size: 16px;
+}
+
+
+/* =================================
+   3. BUTTONS
+================================= */
+
+.action-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.main-btn {
+    padding: 13px 26px;
+    border: 2px solid #fae39c;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #d49a1a, #fae39c, #e0aa2b);
+    color: #13163b;
+    font-weight: 800;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 6px 22px rgba(255, 200, 87, 0.4);
+    transition: 0.28s ease;
+}
+
+.main-btn:hover {
+    background: #fff4cc;
+    box-shadow: 0 0 28px rgba(255, 215, 0, 0.8);
+    transform: translateY(-2px) scale(1.03);
+}
+
+.secondary-btn {
+    padding: 13px 22px;
+    border: 1.5px solid rgba(255, 217, 102, 0.75);
+    border-radius: 30px;
+    background: rgba(23, 28, 74, 0.84);
+    color: #ffd966;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.28s ease;
+}
+
+.secondary-btn:hover {
+    background: rgba(255, 217, 102, 0.16);
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.35);
+    transform: translateY(-2px);
+}
+
+
+/* =================================
+   4. GLASS SECTION CARDS
+================================= */
+
+.glass-card {
+    margin: 34px auto;
+    padding: 28px 24px;
+    max-width: 620px;
+    background: rgba(20, 24, 66, 0.84);
+    border: 1px solid rgba(255, 217, 102, 0.5);
+    border-radius: 22px;
+    box-shadow:
+        0 12px 32px rgba(0, 0, 0, 0.45),
+        0 0 24px rgba(255, 196, 86, 0.15);
+    backdrop-filter: blur(8px);
+}
+
+.section-title {
+    color: #ffd966;
+    font-size: clamp(22px, 5vw, 29px);
+    text-shadow: 0 0 14px rgba(255, 215, 0, 0.35);
+    margin-bottom: 10px;
+}
+
+.section-sub {
+    color: #dad3c6;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+
+/* =================================
+   5. SEALED SURPRISE LETTER
+================================= */
+
+#surprise {
+    display: none;
+    animation: appear 0.55s ease;
+}
+
+.letter-seal {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #d4af37, #fff1b8, #b8860b);
+    color: #101438;
+    font-size: 26px;
+    margin-bottom: 14px;
+    box-shadow: 0 0 22px rgba(255, 215, 0, 0.55);
+}
+
+#surprise p {
+    color: #f4eee2;
+    line-height: 1.85;
+    font-size: 16px;
+    text-align: center;
+}
+
+.toast-bar {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 217, 102, 0.25);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.signature {
+    color: #ffd966;
+    font-weight: 800;
+    font-size: 19px;
+    letter-spacing: 0.5px;
+}
+
+.cheers-msg {
+    font-size: 14px;
+    color: #ffe899;
+    min-height: 20px;
+}
+
+
+/* =================================
+   6. 2027 FORTUNE & VIBE GENERATOR
+================================= */
+
+.fortune-box {
+    margin: 18px auto 20px;
+    padding: 22px 18px;
+    border-radius: 18px;
+    background: rgba(11, 14, 42, 0.85);
+    border: 1px dashed rgba(255, 217, 102, 0.65);
+    transition: transform 0.3s ease;
+}
+
+.fortune-emoji {
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+
+.fortune-word {
+    font-size: 21px;
+    font-weight: 800;
+    color: #ffd966;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.fortune-text {
+    color: #ede6d6;
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+
+/* =================================
+   7. DIGITAL WISH TREE (9 STARS)
+================================= */
+
+.tree-section {
+    margin-top: 56px;
+}
+
+.progress-pill {
+    display: inline-block;
+    padding: 6px 16px;
+    margin-bottom: 18px;
+    border-radius: 999px;
+    background: rgba(255, 215, 0, 0.12);
+    border: 1px solid rgba(255, 217, 102, 0.45);
+    color: #ffe899;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.tree {
+    position: relative;
+    width: 310px;
+    height: 390px;
+    margin: 12px auto 16px;
+}
+
+.tree-body {
+    position: absolute;
+    top: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 132px solid transparent;
+    border-right: 132px solid transparent;
+    border-bottom: 310px solid #c9a227;
+    filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.55));
+}
+
+.tree-body::before {
+    content: "";
+    position: absolute;
+    left: -7px;
+    top: 310px;
+    width: 14px;
+    height: 50px;
+    background: #9e7515;
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.5);
+}
+
+.wish-star {
+    position: absolute;
+    z-index: 3;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #ffd966;
+    border-radius: 50%;
+    background: #141948;
+    color: #ffd966;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 0;
+    transition: transform 0.25s ease, background 0.25s ease;
+    animation: goldGlow 1.6s infinite alternate;
+}
+
+.wish-star:hover {
+    background: #ffd966;
+    color: #101438;
+    transform: scale(1.16);
+    box-shadow: 0 0 26px #ffd700;
+}
+
+.wish-star.visited {
+    background: linear-gradient(135deg, #ffd700, #fff0a6);
+    color: #101438;
+    border-color: #ffffff;
+    box-shadow: 0 0 24px rgba(255, 230, 128, 0.95);
+}
+
+@keyframes goldGlow {
+    from { box-shadow: 0 0 6px rgba(255, 215, 0, 0.55); }
+    to { box-shadow: 0 0 22px rgba(255, 232, 140, 0.95); }
+}
+
+/* Aligned 9 Star Positions */
+.star1 { top: 0px;   left: 133px; }
+.star2 { top: 78px;  left: 86px;  }
+.star3 { top: 78px;  left: 180px; }
+.star4 { top: 156px; left: 58px;  }
+.star5 { top: 156px; left: 133px; }
+.star6 { top: 156px; left: 208px; }
+.star7 { top: 238px; left: 38px;  }
+.star8 { top: 238px; left: 133px; }
+.star9 { top: 238px; left: 228px; }
+
+.wish-message {
+    display: none;
+    max-width: 540px;
+    margin: 22px auto 0;
+    padding: 24px 22px;
+    background: rgba(20, 24, 66, 0.92);
+    border: 1px solid rgba(255, 217, 102, 0.72);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45), 0 0 22px rgba(212, 175, 55, 0.25);
+    animation: appear 0.45s ease;
+}
+
+.wish-tag {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #ffe899;
+    margin-bottom: 6px;
+}
+
+.wish-message h3 {
+    color: #ffd966;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.wish-message p {
+    color: #f3ede0;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.finale-banner {
+    display: none;
+    margin: 22px auto 0;
+    max-width: 560px;
+    padding: 22px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, rgba(255, 196, 86, 0.24), rgba(20, 24, 66, 0.95));
+    border: 2px solid #ffd966;
+    box-shadow: 0 0 32px rgba(255, 215, 0, 0.4);
+    animation: appear 0.6s ease;
+}
+
+.finale-banner h3 {
+    color: #fff0a6;
+    margin-bottom: 8px;
+}
+
+.finale-banner p {
+    color: #f5efe0;
+    line-height: 1.75;
+    font-size: 15px;
+}
+
+
+/* =================================
+   8. SHARE & PERSONALIZE CARD
+================================= */
+
+.share-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+}
+
+.share-input {
+    flex: 1 1 210px;
+    max-width: 280px;
+    padding: 12px 16px;
+    border-radius: 30px;
+    border: 1.5px solid rgba(255, 217, 102, 0.6);
+    background: rgba(10, 13, 38, 0.86);
+    color: #ffffff;
+    font-size: 15px;
+    outline: none;
+}
+
+.share-input::placeholder {
+    color: #9ba8cf;
+}
+
+.share-input:focus {
+    border-color: #ffd966;
+    box-shadow: 0 0 14px rgba(255, 215, 0, 0.35);
+}
+
+.share-status {
+    font-size: 13px;
+    color: #ffe899;
+    min-height: 18px;
+    margin-top: 6px;
+    word-break: break-all;
+}
+
+
+/* =================================
+   9. ANIMATIONS, LANTERNS & CONFETTI
+================================= */
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.bg-star {
+    position: fixed;
+    border-radius: 50%;
+    background: #fff5cc;
+    pointer-events: none;
+    z-index: 0;
+    animation: twinkle 3s infinite ease-in-out;
+}
+
+@keyframes twinkle {
+    0%, 100% { opacity: 0.2; transform: scale(0.8); }
+    50% { opacity: 0.95; transform: scale(1.25); }
+}
+
+.lantern {
+    position: fixed;
+    bottom: -40px;
+    width: 14px;
+    height: 19px;
+    border-radius: 6px 6px 4px 4px;
+    background: radial-gradient(circle at 50% 65%, #fff5c0 0%, #ffb74d 55%, #e65100 100%);
+    box-shadow: 0 0 14px rgba(255, 183, 77, 0.75);
+    opacity: 0.7;
+    pointer-events: none;
+    z-index: 0;
+    animation: floatLantern linear infinite;
+}
+
+@keyframes floatLantern {
+    0% { transform: translateY(0) translateX(0) scale(0.85); opacity: 0; }
+    15% { opacity: 0.72; }
+    85% { opacity: 0.65; }
+    100% { transform: translateY(-112vh) translateX(28px) scale(1.05); opacity: 0; }
+}
+
+.confetti {
+    position: fixed;
+    top: -15px;
+    width: 8px;
+    height: 13px;
+    z-index: 10;
+    pointer-events: none;
+    animation: fall 3s linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+.tap-hint {
+    margin-top: 12px;
+    font-size: 12px;
+    color: #aab7e0;
+    letter-spacing: 0.5px;
+}
+
+
+/* =================================
+   10. FOOTER & MOBILE
+================================= */
+
+footer {
+    margin-top: 46px;
+    color: #d4bf8a;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+@media (max-width: 480px) {
+    .container { padding: 20px 6px 46px; }
+    .top-bar { justify-content: center; }
+    .tree {
+        transform: scale(0.9);
+        transform-origin: top center;
+        margin-bottom: -24px;
+    }
+    .glass-card { padding: 22px 16px; }
+}
+
+</style>
+</head>
+
+
+<body>
+
+<canvas id="fireworksCanvas"></canvas>
+
+<div class="container">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="day-pill" id="dayCounter">📅 Welcome to 2027!</div>
+        <button class="sound-btn" id="soundToggle" onclick="toggleSound()">🔇 Sound: Off</button>
+    </div>
+
+    <!-- MAIN HEADING -->
+    <div class="subtitle">✨ A NEW CHAPTER BEGINS ✨</div>
+    <h1>HAPPY NEW YEAR</h1>
+    <div class="year">2027</div>
+
+    <div class="personal-greeting" id="personalGreeting"></div>
+    <div class="sender-badge">Warm Wishes from Sumith Mandolkar 🐾✨</div>
+
+    <!-- CUSTOM GREETING CARD IMAGE -->
+    <div class="hero-card-wrap">
+        <img
+            src="./newyear2027.png"
+            alt="Happy New Year 2027 Greeting Card"
+            class="hero-card"
+            fetchpriority="high"
+            decoding="async">
+    </div>
+
+    <p class="description">
+        Cheers to another year of fun, wild adventures, warm conversations, and unforgettable memories together!
+        <br>
+        May every single month of 2027 bring you reasons to smile and celebrate.
+    </p>
+
+    <!-- ACTION BUTTONS -->
+    <div class="action-row">
+        <button class="main-btn" onclick="showSurprise()">
+            💌 Open Your Surprise Letter
+        </button>
+        <button class="secondary-btn" onclick="launchCelebration(4)">
+            🎆 Launch Fireworks
+        </button>
+    </div>
+    <div class="tap-hint">Tip: Tap anywhere on the night sky for instant fireworks ✨</div>
+
+    <!-- SEALED SURPRISE LETTER -->
+    <div id="surprise" class="glass-card">
+        <div class="letter-seal">🥂</div>
+        <h2 class="section-title" id="letterHeading">A Heartfelt 2027 Note For You</h2>
+        <p>
+            As we step into <strong>2027</strong>, I hope this year treats you with extra kindness, big breakthroughs, and cozy moments that make you pause and smile.
+            <br><br>
+            May your hard work turn into proud milestones, your worries fade into clarity, and your home stay filled with good health, laughter, and warmth.
+            <br><br>
+            Thank you for being a wonderful part of my journey—here’s to new beginnings, unstoppable energy, and 365 days of friendship, peace, and celebration!
+            <br><br>
+            ✨ <strong>Wishing You a Brilliant, Joyful & Prosperous 2027!</strong> ✨
+        </p>
+
+        <div class="toast-bar">
+            <span class="signature">— Sumith Mandolkar</span>
+            <button class="secondary-btn" onclick="raiseToast()">🥂 Cheers to 2027!</button>
+            <div class="cheers-msg" id="cheersMsg"></div>
+        </div>
+    </div>
+
+    <!-- 2027 FORTUNE & VIBE GENERATOR -->
+    <section class="glass-card">
+        <h2 class="section-title">🔮 Your 2027 Vibe & Fortune</h2>
+        <p class="section-sub">
+            Curious what 2027 has lined up for you? Tap below to draw your lucky theme and prediction for the year!
+        </p>
+
+        <div class="fortune-box" id="fortuneBox">
+            <div class="fortune-emoji" id="fortuneEmoji">✨</div>
+            <div class="fortune-word" id="fortuneWord">Tap to Reveal Your 2027 Theme</div>
+            <div class="fortune-text" id="fortuneText">Your personalized New Year fortune is waiting...</div>
+        </div>
+
+        <button class="main-btn" onclick="drawFortune()">
+            🎲 Reveal My 2027 Fortune
+        </button>
+    </section>
+
+    <!-- DIGITAL WISH TREE (9 STARS) -->
+    <section class="tree-section">
+        <h2 class="section-title">🌟 Digital Wish Tree 🌟</h2>
+        <p class="section-sub">
+            Nine glowing stars, nine special blessings for 2027.
+            <br>
+            Tap every star to unlock a hidden Grand Finale!
+        </p>
+
+        <div class="progress-pill" id="starProgress">⭐ 0 / 9 Wishes Unlocked</div>
+
+        <div class="tree">
+            <div class="tree-body"></div>
+
+            <button class="wish-star star1" onclick="showWish(0, this)" aria-label="Wish 1">👑</button>
+            <button class="wish-star star2" onclick="showWish(1, this)" aria-label="Wish 2">🚀</button>
+            <button class="wish-star star3" onclick="showWish(2, this)" aria-label="Wish 3">🌿</button>
+            <button class="wish-star star4" onclick="showWish(3, this)" aria-label="Wish 4">💛</button>
+            <button class="wish-star star5" onclick="showWish(4, this)" aria-label="Wish 5">✨</button>
+            <button class="wish-star star6" onclick="showWish(5, this)" aria-label="Wish 6">✈️</button>
+            <button class="wish-star star7" onclick="showWish(6, this)" aria-label="Wish 7">💎</button>
+            <button class="wish-star star8" onclick="showWish(7, this)" aria-label="Wish 8">🎯</button>
+            <button class="wish-star star9" onclick="showWish(8, this)" aria-label="Wish 9">💖</button>
+        </div>
+
+        <div class="wish-message" id="wishMessage">
+            <div class="wish-tag" id="wishTag">BLESSING</div>
+            <h3 id="wishTitle">A Special Wish For You</h3>
+            <p id="wishText"></p>
+        </div>
+
+        <div class="finale-banner" id="finaleBanner">
+            <h3>🎆 All 9 Stars Unlocked — Grand 2027 Blessing! 🎆</h3>
+            <p>
+                You’ve gathered every wish on the tree! May 2027 be your finest chapter yet—bright, bold, peaceful, and packed with unforgettable victories. Cheers from <strong>Sumith Mandolkar</strong>! 🥂✨
+            </p>
+        </div>
+    </section>
+
+    <!-- PERSONALIZED LINK SHARER -->
+    <section class="glass-card">
+        <h2 class="section-title">📲 Share With a Friend’s Name</h2>
+        <p class="section-sub">
+            Type a friend or family member’s name to create a custom link that greets them personally at the top!
+        </p>
+
+        <div class="share-form">
+            <input
+                type="text"
+                id="friendNameInput"
+                class="share-input"
+                placeholder="Enter name (e.g., Rahul)"
+                maxlength="35">
+            <button class="main-btn" onclick="copyCustomLink()">🔗 Copy Link</button>
+            <button class="secondary-btn" onclick="shareOnWhatsApp()">💬 WhatsApp</button>
+        </div>
+
+        <div class="share-status" id="shareStatus"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        Crafted with ❤️ and midnight sparks by <strong>Sumith Mandolkar</strong>
+        <br>
+        Happy New Year 2027 ✨🐾
+    </footer>
+
+</div>
+
+
+<script>
+
+/* =================================
+   1. PERSONALIZED URL GREETING (?to=Name)
+================================= */
+
+(function initPersonalization() {
+    const params = new URLSearchParams(window.location.search);
+    const toName = (params.get("to") || "").trim();
+
+    if (toName) {
+        const cleanName = toName.slice(0, 40);
+        const greetingEl = document.getElementById("personalGreeting");
+        greetingEl.textContent = "✨ Wishing You the Happiest 2027, " + cleanName + "! ✨";
+        greetingEl.style.display = "block";
+
+        const letterHeading = document.getElementById("letterHeading");
+        letterHeading.textContent = "A Heartfelt 2027 Note For " + cleanName;
+    }
+
+    // Live 2027 Day Counter
+    const now = new Date();
+    const start2027 = new Date(2027, 0, 1);
+    const dayCounter = document.getElementById("dayCounter");
+
+    if (now.getFullYear() === 2027) {
+        const diffDays = Math.floor((now - start2027) / (1000 * 60 * 60 * 24)) + 1;
+        const remaining = 365 - diffDays;
+        dayCounter.textContent = "📅 Day " + diffDays + " of 2027 • " + remaining + " Fresh Days Ahead";
+    } else {
+        dayCounter.textContent = "📅 Cheers to 365 Fresh Days in 2027 ✨";
+    }
+})();
+
+
+/* =================================
+   2. OPTIONAL SYNTHESIZED SOUND EFFECTS
+================================= */
+
+let soundEnabled = false;
+let audioCtx = null;
+
+function toggleSound() {
+    soundEnabled = !soundEnabled;
+    const btn = document.getElementById("soundToggle");
+    btn.textContent = soundEnabled ? "🔊 Sound: On" : "🔇 Sound: Off";
+    if (soundEnabled) {
+        playSparkle(523.25);
+    }
+}
+
+function playSparkle(baseFreq = 587.33) {
+    if (!soundEnabled) return;
+    try {
+        if (!audioCtx) {
+            audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioCtx.state === "suspended") {
+            audioCtx.resume();
+        }
+        const notes = [baseFreq, baseFreq * 1.25, baseFreq * 1.5];
+        notes.forEach((freq, i) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = "sine";
+            osc.frequency.setValueAtTime(freq, audioCtx.currentTime + i * 0.06);
+            gain.gain.setValueAtTime(0.08, audioCtx.currentTime + i * 0.06);
+            gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + i * 0.06 + 0.35);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(audioCtx.currentTime + i * 0.06);
+            osc.stop(audioCtx.currentTime + i * 0.06 + 0.36);
+        });
+    } catch (e) {}
+}
+
+
+/* =================================
+   3. 9 DIGITAL WISH TREE BLESSINGS
+================================= */
+
+const wishes = [
+    {
+        tag: "WISH 1 • BRIGHT BEGINNINGS",
+        title: "👑 Crown Your Year With Joy",
+        text: "May 2027 kick off with fresh energy, clear purpose, and moments that light up your face every single week."
+    },
+    {
+        tag: "WISH 2 • CAREER & GROWTH",
+        title: "🚀 Unstoppable Momentum",
+        text: "May every skill you sharpen and every late night you put in open bigger doors, exciting milestones, and proud wins."
+    },
+    {
+        tag: "WISH 3 • HEALTH & PEACE",
+        title: "🌿 Calm Mind, Strong Body",
+        text: "May you enjoy deep rest, vibrant health, zero unnecessary stress, and peaceful mornings all through 2027."
+    },
+    {
+        tag: "WISH 4 • FRIENDSHIP & WARMTH",
+        title: "💛 Real People, Real Laughs",
+        text: "May you stay surrounded by loyal friends, caring family, late-night conversations, and memories worth retelling."
+    },
+    {
+        tag: "WISH 5 • MAGIC MOMENTS",
+        title: "✨ Unexpected Good News",
+        text: "May 2027 surprise you with those out-of-the-blue breakthroughs and happy coincidences you didn't even see coming."
+    },
+    {
+        tag: "WISH 6 • ADVENTURE",
+        title: "✈️ New Roads & Horizons",
+        text: "May this be the year of spontaneous road trips, scenic sunsets, new cities, and stories you'll cherish forever."
+    },
+    {
+        tag: "WISH 7 • PROSPERITY",
+        title: "💎 Abundance & Stability",
+        text: "May your finances grow steadily, your smart decisions pay off, and every month bring greater comfort and freedom."
+    },
+    {
+        tag: "WISH 8 • COURAGE",
+        title: "🎯 Bold Moves Pay Off",
+        text: "May you have the confidence to chase the goals that excite you most—and the resilience to turn every hurdle into a stepping stone."
+    },
+    {
+        tag: "WISH 9 • HEART'S DESIRE",
+        title: "💖 Dreams Turning Real",
+        text: "Whatever quiet dream you're carrying into 2027, may this be the year it finally comes true in the best possible way."
+    }
+];
+
+const unlockedStars = new Set();
+let finaleTriggered = false;
+
+function showWish(index, btnEl) {
+    const item = wishes[index];
+    const message = document.getElementById("wishMessage");
+
+    document.getElementById("wishTag").textContent = item.tag;
+    document.getElementById("wishTitle").textContent = item.title;
+    document.getElementById("wishText").textContent = item.text;
+    message.style.display = "block";
+
+    unlockedStars.add(index);
+    if (btnEl) btnEl.classList.add("visited");
+
+    document.getElementById("starProgress").textContent =
+        "⭐ " + unlockedStars.size + " / " + wishes.length + " Wishes Unlocked";
+
+    playSparkle(520 + index * 40);
+    createConfetti(45);
+    launchCelebration(2);
+
+    if (unlockedStars.size === wishes.length && !finaleTriggered) {
+        finaleTriggered = true;
+        const finale = document.getElementById("finaleBanner");
+        finale.style.display = "block";
+        createConfetti(120);
+        launchCelebration(8);
+        setTimeout(() => {
+            finale.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }, 350);
+    } else {
+        message.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+}
+
+
+/* =================================
+   4. SURPRISE LETTER & TOAST
+================================= */
+
+function showSurprise() {
+    const message = document.getElementById("surprise");
+    message.style.display = "block";
+    playSparkle(659.25);
+    createConfetti(80);
+    launchCelebration(3);
+    message.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+let toastCount = 0;
+const toastReplies = [
+    "🥂 Cheers! May 2027 be legendary!",
+    "✨ Double cheers to good vibes & big wins!",
+    "🎉 That's the spirit—2027 is officially yours!",
+    "🎆 Unlimited cheers! Keep the celebration going!"
+];
+
+function raiseToast() {
+    const msg = toastReplies[Math.min(toastCount, toastReplies.length - 1)];
+    toastCount++;
+    document.getElementById("cheersMsg").textContent = msg;
+    playSparkle(783.99);
+    createConfetti(55);
+    launchCelebration(3);
+}
+
+
+/* =================================
+   5. 2027 FORTUNE & VIBE GENERATOR
+================================= */
+
+const fortunes = [
+    { emoji: "🏆", word: "YEAR OF BREAKTHROUGHS", text: "A goal you've been patiently building toward clicks into place sooner than you expect." },
+    { emoji: "🌍", word: "PASSPORT TO ADVENTURE", text: "At least one unforgettable trip this year will refresh your mind and bring awesome stories." },
+    { emoji: "⚡", word: "MAIN CHARACTER ENERGY", text: "Confidence is your superpower in 2027—say yes to the big stage when it calls." },
+    { emoji: "🪙", word: "SMART ABUNDANCE", text: "A sharp decision in the first half of the year brings lasting rewards and peace of mind." },
+    { emoji: "🌅", word: "GOLDEN SERENITY", text: "Less noise, deeper focus, and a calm rhythm that makes everyday life genuinely enjoyable." },
+    { emoji: "🤝", word: "POWERFUL CONNECTIONS", text: "A meaningful conversation this year introduces a friend, mentor, or opportunity you'll value for years." },
+    { emoji: "🎨", word: "CREATIVE SPARK", text: "A fresh idea or side project lights up your curiosity and surprises even you with how well it turns out." },
+    { emoji: "💪", word: "PEAK VITALITY", text: "Consistency beats perfection in 2027—small daily habits leave you feeling stronger than ever." },
+    { emoji: "🎁", word: "PLOT TWIST OF JOY", text: "Expect a delightful mid-year surprise that turns an ordinary week into a core memory." },
+    { emoji: "🧭", word: "CRYSTAL CLARITY", text: "Old doubts fade away in 2027, leaving you focused on exactly what matters most." },
+    { emoji: "🎶", word: "PURE CELEBRATION", text: "More music, more laughter, and more reasons to gather with the people you care about." },
+    { emoji: "🌟", word: "SILENT WINS, LOUD RESULTS", text: "Keep doing your thing quietly—your results in 2027 will speak louder than anything." }
+];
+
+let lastFortuneIndex = -1;
+
+function drawFortune() {
+    let idx;
+    do {
+        idx = Math.floor(Math.random() * fortunes.length);
+    } while (idx === lastFortuneIndex);
+    lastFortuneIndex = idx;
+
+    const f = fortunes[idx];
+    const box = document.getElementById("fortuneBox");
+    box.style.transform = "scale(0.96)";
+
+    setTimeout(() => {
+        document.getElementById("fortuneEmoji").textContent = f.emoji;
+        document.getElementById("fortuneWord").textContent = f.word;
+        document.getElementById("fortuneText").textContent = f.text;
+        box.style.transform = "scale(1)";
+    }, 120);
+
+    playSparkle(698.46);
+    launchCelebration(2);
+}
+
+
+/* =================================
+   6. PERSONALIZED LINK SHARER
+================================= */
+
+function getPersonalizedUrl() {
+    const rawName = document.getElementById("friendNameInput").value.trim();
+    const base = window.location.origin + window.location.pathname;
+    if (!rawName) return base;
+    return base + "?to=" + encodeURIComponent(rawName);
+}
+
+function copyCustomLink() {
+    const url = getPersonalizedUrl();
+    const status = document.getElementById("shareStatus");
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(() => {
+            status.textContent = "✅ Link copied! Paste it in WhatsApp: " + url;
+        }).catch(() => {
+            status.textContent = "Copy this link: " + url;
+        });
+    } else {
+        status.textContent = "Copy this link: " + url;
+    }
+}
+
+function shareOnWhatsApp() {
+    const rawName = document.getElementById("friendNameInput").value.trim();
+    const url = getPersonalizedUrl();
+    const greeting = rawName
+        ? "✨ Happy New Year 2027, " + rawName + "! 🥂\nI made a special New Year greeting & Digital Wish Tree for you:\n" + url
+        : "✨ Happy New Year 2027! 🥂\nTap to open your New Year greeting & Digital Wish Tree:\n" + url;
+    window.open("https://wa.me/?text=" + encodeURIComponent(greeting), "_blank");
+}
+
+
+/* =================================
+   7. CONFETTI, TWINKLING SKY & LANTERNS
+================================= */
+
+function createConfetti(count = 70) {
+    const colors = ["#FFD700", "#F5E3A3", "#9BF6FF", "#FF8FAB", "#FFB74D", "#FFFFFF"];
+
+    for (let i = 0; i < count; i++) {
+        const piece = document.createElement("div");
+        piece.className = "confetti";
+        piece.style.left = Math.random() * 100 + "vw";
+        piece.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+        piece.style.animationDuration = (2 + Math.random() * 2.8) + "s";
+        piece.style.animationDelay = Math.random() * 0.9 + "s";
+        document.body.appendChild(piece);
+        setTimeout(() => piece.remove(), 5000);
+    }
+}
+
+(function createAtmosphere() {
+    for (let i = 0; i < 48; i++) {
+        const star = document.createElement("div");
+        star.className = "bg-star";
+        const size = (1 + Math.random() * 2.4) + "px";
+        star.style.width = size;
+        star.style.height = size;
+        star.style.top = Math.random() * 100 + "vh";
+        star.style.left = Math.random() * 100 + "vw";
+        star.style.animationDelay = (Math.random() * 3) + "s";
+        document.body.appendChild(star);
+    }
+
+    for (let i = 0; i < 9; i++) {
+        const lantern = document.createElement("div");
+        lantern.className = "lantern";
+        lantern.style.left = (5 + Math.random() * 90) + "vw";
+        lantern.style.animationDuration = (14 + Math.random() * 12) + "s";
+        lantern.style.animationDelay = (Math.random() * 10) + "s";
+        document.body.appendChild(lantern);
+    }
+})();
+
+
+/* =================================
+   8. INTERACTIVE CANVAS FIREWORKS
+================================= */
+
+const canvas = document.getElementById("fireworksCanvas");
+const ctx = canvas.getContext("2d");
+let particles = [];
+
+function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+}
+window.addEventListener("resize", resizeCanvas);
+resizeCanvas();
+
+const fwColors = ["#FFD700", "#FFF0A6", "#9BF6FF", "#FF8FAB", "#BDB2FF", "#FFB74D"];
+
+function spawnFirework(x, y) {
+    const color = fwColors[Math.floor(Math.random() * fwColors.length)];
+    const count = 34;
+    for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.2;
+        const speed = 1.6 + Math.random() * 4.2;
+        particles.push({
+            x,
+            y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            alpha: 1,
+            decay: 0.014 + Math.random() * 0.015,
+            size: 1.8 + Math.random() * 2.2,
+            color
+        });
+    }
+}
+
+function launchCelebration(bursts = 3) {
+    for (let i = 0; i < bursts; i++) {
+        setTimeout(() => {
+            const x = window.innerWidth * (0.15 + Math.random() * 0.7);
+            const y = window.innerHeight * (0.12 + Math.random() * 0.45);
+            spawnFirework(x, y);
+        }, i * 240);
+    }
+}
+
+document.addEventListener("click", (e) => {
+    if (e.target.closest("button, input, a")) return;
+    spawnFirework(e.clientX, e.clientY);
+});
+
+function animateFireworks() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.045;
+        p.vx *= 0.985;
+        p.alpha -= p.decay;
+
+        if (p.alpha <= 0) {
+            particles.splice(i, 1);
+            continue;
+        }
+
+        ctx.save();
+        ctx.globalAlpha = p.alpha;
+        ctx.fillStyle = p.color;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+    }
+
+    requestAnimationFrame(animateFireworks);
+}
+animateFireworks();
+
+window.addEventListener("load", () => {
+    setTimeout(() => launchCelebration(3), 450);
+});
+
+</script>
+
+</body>
+</html>
